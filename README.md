@@ -7,7 +7,7 @@
 👉 [Нажми сюда, чтобы играть!](https://laser-cat.netlify.app/)
 
 ## 📱 Скачать APK
-(если есть ссылка на APK — вставь сюда)
+(https://github.com/s49207199-stack/laser-cat/releases/tag/Laser-Cat)
 
 ## 🐾 Что внутри
 - **Лужайка Барсиков** — корми, катай и подбрасывай котов.
@@ -18,6 +18,7 @@
 ## 🛠️ Технологии
 - HTML
 - CSS
+- ChatGPT (ИИ-помощник)
 - JavaScript
 - DeepSeek (ИИ-помощник)
 - Claude (ИИ-помощник)
